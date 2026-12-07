@@ -213,6 +213,17 @@
       "minVersion": "1.0",
       "category": "brain",
       "appStoreId": "6825840603"
+    },
+    {
+      "id": "blinkdraw",
+      "name": "BlinkDraw",
+      "bundleId": "com.dokugames.blinkdraw",
+      "tagline": "See it, blink, draw it from memory",
+      "icon": "https://raw.githubusercontent.com/mkparkin/doku-games/main/icons/blinkdraw.png",
+      "featured": false,
+      "minVersion": "1.0",
+      "category": "brain",
+      "appStoreId": "6836326796"
     }
   ]
 }
