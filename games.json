@@ -125,7 +125,7 @@
       "name": "School Day",
       "bundleId": "com.dokugames.schoolday",
       "tagline": "Bell schedule & snow day odds",
-      "icon": "",
+      "icon": "https://raw.githubusercontent.com/mkparkin/doku-games/main/icons/schoolday.png",
       "featured": false,
       "minVersion": "1.0",
       "category": "life"
@@ -135,7 +135,7 @@
       "name": "Nature Passport",
       "bundleId": "com.dokugames.naturepassport",
       "tagline": "Stamp every park you visit",
-      "icon": "",
+      "icon": "https://raw.githubusercontent.com/mkparkin/doku-games/main/icons/naturepassport.png",
       "featured": false,
       "minVersion": "1.0",
       "category": "life"
