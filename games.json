@@ -41,16 +41,6 @@
       "category": "fun"
     },
     {
-      "id": "factorsafari",
-      "name": "Factor Safari",
-      "bundleId": "com.dokugames.factorsafari",
-      "tagline": "Find the product, clear the board",
-      "icon": "https://raw.githubusercontent.com/mkparkin/doku-games/main/icons/factorsafari.png",
-      "featured": false,
-      "minVersion": "1",
-      "category": "brain"
-    },
-    {
       "id": "figured",
       "name": "Figured Out",
       "bundleId": "com.dokugames.figured",
@@ -122,7 +112,7 @@
     },
     {
       "id": "schoolday",
-      "name": "School Day",
+      "name": "Nextbell",
       "bundleId": "com.dokugames.schoolday",
       "tagline": "Bell schedule & snow day odds",
       "icon": "https://raw.githubusercontent.com/mkparkin/doku-games/main/icons/schoolday.png",
