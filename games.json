@@ -230,6 +230,17 @@
       "minVersion": "1.0",
       "category": "brain",
       "appStoreId": "6836326796"
+    },
+    {
+      "id": "beachcheck",
+      "name": "BeachCheck",
+      "bundleId": "com.dokugames.util02",
+      "tagline": "Miami beach flags, UV & water",
+      "icon": "",
+      "featured": false,
+      "minVersion": "1.0",
+      "category": "life",
+      "appStoreId": "6825839302"
     }
   ]
 }
