@@ -230,6 +230,17 @@
       "minVersion": "1.0",
       "category": "brain",
       "appStoreId": "6836326796"
+    },
+    {
+      "id": "whalefall",
+      "name": "Whale Fall",
+      "bundleId": "com.dokugames.whalefall",
+      "appStoreId": "6831596041",
+      "tagline": "Feed the deep sea, cube by cube",
+      "icon": "https://raw.githubusercontent.com/mkparkin/doku-games/main/icons/whalefall.png",
+      "featured": false,
+      "minVersion": "1.0",
+      "category": "brain"
     }
   ]
 }
