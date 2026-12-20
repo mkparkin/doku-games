@@ -241,6 +241,17 @@
       "featured": false,
       "minVersion": "1.0",
       "category": "brain"
+    },
+    {
+      "id": "beachcheck",
+      "name": "BeachCheck",
+      "bundleId": "com.dokugames.util02",
+      "appStoreId": "6825839302",
+      "tagline": "Miami beach flags, UV & water",
+      "icon": "https://raw.githubusercontent.com/mkparkin/doku-games/main/icons/beachcheck.png",
+      "featured": false,
+      "minVersion": "1.0",
+      "category": "life"
     }
   ]
 }
