@@ -252,6 +252,17 @@
       "featured": false,
       "minVersion": "1.0",
       "category": "life"
+    },
+    {
+      "id": "lyrebox",
+      "name": "Lyrebox",
+      "bundleId": "com.dokugames.util10",
+      "tagline": "Mechanical 3D take-apart game",
+      "icon": "https://raw.githubusercontent.com/mkparkin/doku-games/main/icons/lyrebox.png",
+      "featured": false,
+      "minVersion": "1.0",
+      "category": "brain",
+      "appStoreId": "6851078972"
     }
   ]
 }
