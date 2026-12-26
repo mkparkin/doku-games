@@ -52,7 +52,7 @@
       "tagline": "Geometry puzzles, drawn to scale",
       "icon": "https://raw.githubusercontent.com/mkparkin/doku-games/main/icons/figured.png",
       "featured": false,
-      "minVersion": "1",
+      "minVersion": "1.5",
       "category": "brain"
     },
     {
