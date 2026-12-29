@@ -274,6 +274,17 @@
       "minVersion": "1.0",
       "category": "arcade",
       "appStoreId": "6852139727"
+    },
+    {
+      "id": "hidehatch",
+      "name": "Hide & Hatch",
+      "bundleId": "com.dokugames.util04",
+      "appStoreId": "6825839605",
+      "tagline": "Easter egg hunt for families",
+      "icon": "https://raw.githubusercontent.com/mkparkin/doku-games/main/icons/hidehatch.png",
+      "featured": false,
+      "minVersion": "1.0",
+      "category": "fun"
     }
   ]
 }
