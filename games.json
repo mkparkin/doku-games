@@ -285,6 +285,17 @@
       "featured": false,
       "minVersion": "1.0",
       "category": "fun"
+    },
+    {
+      "id": "vacuum",
+      "name": "Vacuum",
+      "bundleId": "com.dokugames.vacuumpulse",
+      "appStoreId": "6837704667",
+      "tagline": "Tap, pull and pop!",
+      "icon": "https://raw.githubusercontent.com/mkparkin/doku-games/main/icons/vacuum.png",
+      "featured": true,
+      "minVersion": "1.0",
+      "category": "fun"
     }
   ]
 }
